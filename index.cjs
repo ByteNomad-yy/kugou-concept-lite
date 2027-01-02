@@ -1,1 +1,157 @@
-J3VzZSBzdHJpY3QnOwoKLy8gRm9saXVtIDIgc291cmNlIG1vZCBtYWluIGVudHJ5IGZvciB0aGUgS3VHb3UgY29uY2VwdCB2ZXJzaW9uICgibGl0ZSIpLgovLyBUaGUgcmVuZGVyZXIgbmV2ZXIgdG91Y2hlcyBLdUdvdSBlbmRwb2ludHMgZGlyZWN0bHk6IGl0IGNhbGxzIGBmb2xpdW0ucnBjLmNhbGxgCi8vIGFuZCB0aGlzIGVudHJ5IHVzZXMgdGhlIHZlbmRvcmVkIEt1R291TXVzaWNBcGkgdjEuNi4zIHdpdGggdGhlIGxpdGUgZGV2aWNlIHByb2ZpbGUuCgpjb25zdCBjcnlwdG8gPSByZXF1aXJlKCdub2RlOmNyeXB0bycpOwpjb25zdCBwYXRoID0gcmVxdWlyZSgnbm9kZTpwYXRoJyk7CmNvbnN0IHsgY3JlYXRlQnJpZGdlIH0gPSByZXF1aXJlKCcuL2JyaWRnZS5janMnKTsKCmNvbnN0IEFOT05ZTU9VU19TRUFSQ0hfU0FMVCA9ICdMblQ2eHBOM2tobTM2enNlMFF6dm1nVFozd2FXZFJTQSc7CmNvbnN0IEFOT05ZTU9VU19TRUFSQ0hfVVJMID0gJ2h0dHA6Ly9jb21wbGV4c2VhcmNoLmt1Z291LmNvbS92Mi9zZWFyY2gvc29uZyc7CmNvbnN0IExFR0FDWV9QTEFZX0lORk9fVVJMID0gJ2h0dHBzOi8vbS5rdWdvdS5jb20vYXBwL2kvZ2V0U29uZ0luZm8ucGhwJzsKY29uc3QgTFlSSUNfU0VBUkNIX1VSTCA9ICdodHRwczovL2x5cmljcy5rdWdvdS5jb20vc2VhcmNoJzsKY29uc3QgTUFYX0tFWVdPUkRfTEVOR1RIID0gMjAwOwoKY29uc3QgbWQ1ID0gKHRleHQpID0+IGNyeXB0by5jcmVhdGVIYXNoKCdtZDUnKS51cGRhdGUodGV4dCkuZGlnZXN0KCdoZXgnKTsKY29uc3QgbWVzc2FnZU9mID0gKGVycm9yKSA9PiAoZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpKTsKY29uc3QgaXNQYWdlTnVtYmVyID0gKHZhbHVlLCBtYXgpID0+IHR5cGVvZiB2YWx1ZSA9PT0gJ251bWJlcicgJiYgTnVtYmVyLmlzSW50ZWdlcih2YWx1ZSkgJiYgdmFsdWUgPj0gMSAmJiB2YWx1ZSA8PSBtYXg7CmNvbnN0IGlzS3Vnb3VIYXNoID0gKHZhbHVlKSA9PiB0eXBlb2YgdmFsdWUgPT09ICdzdHJpbmcnICYmIC9eWzAtOWEtekEtWl17MSw2NH0kLy50ZXN0KHZhbHVlKTsKCmZ1bmN0aW9uIGN1dEtleXdvcmQoa2V5d29yZCkgewogIGlmIChrZXl3b3JkLmxlbmd0aCA8PSBNQVhfS0VZV09SRF9MRU5HVEgpIHJldHVybiBrZXl3b3JkOwogIGNvbnN0IGxhc3QgPSBrZXl3b3JkLmNoYXJDb2RlQXQoTUFYX0tFWVdPUkRfTEVOR1RIIC0gMSk7CiAgY29uc3Qgc3BsaXRzUGFpciA9IGxhc3QgPj0gMHhEODAwICYmIGxhc3QgPD0gMHhEQkZGOwogIHJldHVybiBrZXl3b3JkLnNsaWNlKDAsIE1BWF9LRVlXT1JEX0xFTkdUSCAtIChzcGxpdHNQYWlyID8gMSA6IDApKTsKfQoKLy8gS3VHb3UgQW5kcm9pZCBzaWduZWQgYW5vbnltb3VzIHNlYXJjaCwgdXNlZCB3aGVuIHRoZSBhY2NvdW50LWJhY2tlZCBzZWFyY2ggcmV0dXJucyBub3RoaW5nCi8vIG9yIGJlZm9yZSBzaWduLWluLiBLZXB0IGFzIGEgcGxhaW4gcmVxdWVzdCAobm8gYXJiaXRyYXJ5IFVSTCBwcm94eSBpbiB0aGUgUlBDIHN1cmZhY2UpLgpmdW5jdGlvbiBidWlsZEFub255bW91c1NlYXJjaChrZXl3b3JkLCBwYWdlLCBwYWdlc2l6ZSwgbm93ID0gRGF0ZS5ub3coKSkgewogIGNvbnN0IG1pZCA9IG1kNShTdHJpbmcobm93KSk7CiAgY29uc3QgcGFyYW1zID0gewogICAgc29ydHR5cGU6ICcwJywKICAgIGtleXdvcmQ6IGN1dEtleXdvcmQoa2V5d29yZCksCiAgICBwYWdlc2l6ZSwKICAgIHBhZ2UsCiAgICB1c2VyaWQ6ICcwJywKICAgIGFwcGlkOiAnMzExNicsCiAgICB0b2tlbjogJycsCiAgICBjbGllbnR0aW1lOiBNYXRoLmZsb29yKG5vdyAvIDEwMDApLAogICAgaXNjb3JyZWN0aW9uOiAnMScsCiAgICB1dWlkOiAnLScsCiAgICBtaWQsCiAgICBkZmlkOiAnLScsCiAgICBjbGllbnR2ZXI6ICcxMTA3MCcsCiAgICBwbGF0Zm9ybTogJ0FuZHJvaWRGaWx0ZXInLAogIH07CiAgY29uc3Qgc2lnbmF0dXJlU291cmNlID0gT2JqZWN0LmtleXMocGFyYW1zKQogICAgLnNvcnQoKQogICAgLm1hcCgoa2V5KSA9PiBgJHtrZXl9PSR7cGFyYW1zW2tleV19YCkKICAgIC5qb2luKCcnKTsKICBwYXJhbXMuc2lnbmF0dXJlID0gbWQ1KGAke0FOT05ZTU9VU19TRUFSQ0hfU0FMVH0ke3NpZ25hdHVyZVNvdXJjZX0ke0FOT05ZTU9VU19TRUFSQ0hfU0FMVH1gKTsKICBjb25zdCB1cmwgPSBuZXcgVVJMKEFOT05ZTU9VU19TRUFSQ0hfVVJMKTsKICBmb3IgKGNvbnN0IFtrZXksIHZhbHVlXSBvZiBPYmplY3QuZW50cmllcyhwYXJhbXMpKSB1cmwuc2VhcmNoUGFyYW1zLnNldChrZXksIFN0cmluZyh2YWx1ZSkpOwogIHJldHVybiB7CiAgICB1cmw6IHVybC50b1N0cmluZygpLAogICAgaGVhZGVyczogewogICAgICAnVXNlci1BZ2VudCc6ICdBbmRyb2lkMTQtMTA3MC0xMTA3MC0yMDEtMC1TZWFyY2hTb25nLXdpZmknLAogICAgICAnS0ctUmVjJzogJzEnLAogICAgICAnS0ctUkMnOiAnMScsCiAgICAgICdLRy1DTElFTlRUSU1FTVMnOiBTdHJpbmcobm93KSwKICAgICAgbWlkLAogICAgICAneC1yb3V0ZXInOiAnY29tcGxleHNlYXJjaC5rdWdvdS5jb20nLAogICAgfSwKICB9Owp9CgpmdW5jdGlvbiBidWlsZExlZ2FjeVBsYXlJbmZvKGhhc2gpIHsKICBjb25zdCB1cmwgPSBuZXcgVVJMKExFR0FDWV9QTEFZX0lORk9fVVJMKTsKICB1cmwuc2VhcmNoUGFyYW1zLnNldCgnY21kJywgJ3BsYXlJbmZvJyk7CiAgdXJsLnNlYXJjaFBhcmFtcy5zZXQoJ2hhc2gnLCBoYXNoKTsKICByZXR1cm4gewogICAgdXJsOiB1cmwudG9TdHJpbmcoKSwKICAgIGhlYWRlcnM6IHsKICAgICAgJ1VzZXItQWdlbnQnOiAnTW96aWxsYS81LjAgKExpbnV4OyBBbmRyb2lkIDE0KSBBcHBsZVdlYktpdC81MzcuMzYgQ2hyb21lLzEyNC4wLjAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNicsCiAgICB9LAogIH07Cn0KCm1vZHVsZS5leHBvcnRzID0gZnVuY3Rpb24gYWN0aXZhdGUoYXBpKSB7CiAgLy8gS3VHb3UgbWVkaWEgQ0ROIG5lZWRzIENPUlMgcGVybWlzc2lvbiBmb3IgdGhlIHJlbmRlcmVyJ3MgYXVkaW8gYW5kIGNvdmVyIGVsZW1lbnRzLgogIGFwaS5tZWRpYS5hbGxvdyh7IGhvc3RzOiBbJ2t1Z291LmNvbScsICcqLmt1Z291LmNvbScsICdrZ2ltZy5jb20nLCAnKi5rZ2ltZy5jb20nXSB9KTsKCiAgY29uc3QgYnJpZGdlID0gY3JlYXRlQnJpZGdlKHsKICAgIHN0b3JhZ2U6IGFwaS5zdG9yYWdlLAogICAgc2VhbDogYXBpLnNlYWwsCiAgICB3YXJuOiAobWVzc2FnZSwgZXh0cmEpID0+IGFwaS5sb2cud2FybihtZXNzYWdlLCBleHRyYSksCiAgICBhcGlMb2FkZXI6ICgpID0+IHJlcXVpcmUocGF0aC5qb2luKF9fZGlybmFtZSwgJ3ZlbmRvcicsICdrdWdvdS1hcGknLCAnbG9hZGVyLmpzJykpLmxvYWQoKSwKICB9KTsKCiAgLy8gVGhpcmQtcGFydHkgc291cmNlcyBhcmUga25vd24gdG8gdGhlIGhvc3QgYXMgYGZvbGl1bS48bW9kIGlkPi48c291cmNlIGlkPmAuCiAgY29uc3QgW2ZpcnN0U291cmNlXSA9IGFwaS5tYW5pZmVzdD8uc291cmNlcyA/PyBbXTsKICBpZiAoZmlyc3RTb3VyY2U/LmlkKSB7CiAgICBhcGkuZGlhZ25vc3RpY3MucmVnaXN0ZXIoYGZvbGl1bS4ke2FwaS5tYW5pZmVzdC5pZH0uJHtmaXJzdFNvdXJjZS5pZH1gLCB7CiAgICAgIGdldERpYWdub3N0aWNzOiAoKSA9PiBicmlkZ2UuZ2V0U3RhdHVzKCksCiAgICB9KTsKICB9CgogIGFwaS5ycGMuaGFuZGxlKCdyZXF1ZXN0JywgYXN5bmMgKG9wZXJhdGlvbiwgcGFyYW1zKSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCBkYXRhID0gYXdhaXQgYnJpZGdlLnJlcXVlc3QoU3RyaW5nKG9wZXJhdGlvbiksIHBhcmFtcyAmJiB0eXBlb2YgcGFyYW1zID09PSAnb2JqZWN0JyA/IHBhcmFtcyA6IHt9KTsKICAgICAgcmV0dXJuIHsgb2s6IHRydWUsIGRhdGEgfTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIC8vIFRoZSBicmlkZ2UncyBtZXNzYWdlIGNvbnRhaW5zIG9wZXJhdGlvbi9zdGF0dXMvZXJyb3JfY29kZSBhbmQgbmV2ZXIgY3JlZGVudGlhbHMuCiAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgbWVzc2FnZTogbWVzc2FnZU9mKGVycm9yKSB9OwogICAgfQogIH0pOwoKICBjb25zdCBhc2tQbGFpbiA9IGFzeW5jIChyZXF1ZXN0KSA9PiB7CiAgICB0cnkgewogICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGFwaS5uZXQuZmV0Y2gocmVxdWVzdC51cmwsIHsKICAgICAgICBtZXRob2Q6ICdHRVQnLAogICAgICAgIGhlYWRlcnM6IHJlcXVlc3QuaGVhZGVycywKICAgICAgICBjcmVkZW50aWFsczogJ29taXQnLAogICAgICB9KTsKICAgICAgcmV0dXJuIHsgc3RhdHVzOiByZXNwb25zZS5zdGF0dXMsIGJvZHlUZXh0OiBhd2FpdCByZXNwb25zZS50ZXh0KCkgfTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHJldHVybiB7IHVucmVhY2hhYmxlOiB0cnVlLCBtZXNzYWdlOiBtZXNzYWdlT2YoZXJyb3IpIH07CiAgICB9CiAgfTsKCiAgYXBpLnJwYy5oYW5kbGUoJ3Nlc3Npb25JbmZvJywgKCkgPT4gYnJpZGdlLmdldFNlc3Npb25JbmZvKCkpOwoKICBhcGkucnBjLmhhbmRsZSgnYW5vbnltb3VzU2VhcmNoJywgKGtleXdvcmQsIHBhZ2UsIHBhZ2VzaXplKSA9PiB7CiAgICBpZiAodHlwZW9mIGtleXdvcmQgIT09ICdzdHJpbmcnIHx8ICFpc1BhZ2VOdW1iZXIocGFnZSwgMTAwMDApIHx8ICFpc1BhZ2VOdW1iZXIocGFnZXNpemUsIDEwMCkpIHsKICAgICAgcmV0dXJuIFByb21pc2UucmVqZWN0KG5ldyBUeXBlRXJyb3IoJ2Fub255bW91c1NlYXJjaCBleHBlY3RzIGEga2V5d29yZCBhbmQgdHdvIHBhZ2UgbnVtYmVycycpKTsKICAgIH0KICAgIHJldHVybiBhc2tQbGFpbihidWlsZEFub255bW91c1NlYXJjaChrZXl3b3JkLCBwYWdlLCBwYWdlc2l6ZSkpOwogIH0pOwoKICBhcGkucnBjLmhhbmRsZSgnbGVnYWN5UGxheUluZm8nLCAoaGFzaCkgPT4gewogICAgaWYgKCFpc0t1Z291SGFzaChoYXNoKSkgcmV0dXJuIFByb21pc2UucmVqZWN0KG5ldyBUeXBlRXJyb3IoJ2xlZ2FjeVBsYXlJbmZvIGV4cGVjdHMgYSB0cmFjayBoYXNoJykpOwogICAgcmV0dXJuIGFza1BsYWluKGJ1aWxkTGVnYWN5UGxheUluZm8oaGFzaCkpOwogIH0pOwoKICAvLyBLdUdvdSdzIC92MS9zZWFyY2ggbHlyaWMgZW5kcG9pbnQgc29tZXRpbWVzIGFuc3dlcnMgd2l0aCBhbiBlbXB0eSBib2R5OyB0aGUgY2xhc3NpYwogIC8vIC9zZWFyY2ggZW5kcG9pbnQgc3RpbGwgc3VwcGxpZXMgdGhlIGNhbmRpZGF0ZSBpZCArIGFjY2Vzc2tleSBmb3IgL2Rvd25sb2FkLgogIGFwaS5ycGMuaGFuZGxlKCdseXJpY1NlYXJjaCcsIChoYXNoKSA9PiB7CiAgICBpZiAoIWlzS3Vnb3VIYXNoKGhhc2gpKSByZXR1cm4gUHJvbWlzZS5yZWplY3QobmV3IFR5cGVFcnJvcignbHlyaWNTZWFyY2ggZXhwZWN0cyBhIHRyYWNrIGhhc2gnKSk7CiAgICBjb25zdCB1cmwgPSBuZXcgVVJMKExZUklDX1NFQVJDSF9VUkwpOwogICAgdXJsLnNlYXJjaFBhcmFtcy5zZXQoJ3ZlcicsICcxJyk7CiAgICB1cmwuc2VhcmNoUGFyYW1zLnNldCgnbWFuJywgJ25vJyk7CiAgICB1cmwuc2VhcmNoUGFyYW1zLnNldCgnY2xpZW50JywgJ2FuZHJvaWQnKTsKICAgIHVybC5zZWFyY2hQYXJhbXMuc2V0KCdoYXNoJywgaGFzaCk7CiAgICByZXR1cm4gYXNrUGxhaW4oewogICAgICB1cmw6IHVybC50b1N0cmluZygpLAogICAgICBoZWFkZXJzOiB7ICdVc2VyLUFnZW50JzogJ0FuZHJvaWQxNS0xMDcwLTExMDgzLTQ2LTAtRGlzY292ZXJ5RFJBRFByb3RvY29sLXdpZmknIH0sCiAgICB9KTsKICB9KTsKfTsK
+'use strict';
+
+// Folium 2 source mod main entry for the KuGou concept version ("lite").
+// The renderer never touches KuGou endpoints directly: it calls `folium.rpc.call`
+// and this entry uses the vendored KuGouMusicApi v1.6.3 with the lite device profile.
+
+const crypto = require('node:crypto');
+const path = require('node:path');
+const { createBridge } = require('./bridge.cjs');
+
+const ANONYMOUS_SEARCH_SALT = 'LnT6xpN3khm36zse0QzvmgTZ3waWdRSA';
+const ANONYMOUS_SEARCH_URL = 'http://complexsearch.kugou.com/v2/search/song';
+const LEGACY_PLAY_INFO_URL = 'https://m.kugou.com/app/i/getSongInfo.php';
+const LYRIC_SEARCH_URL = 'https://lyrics.kugou.com/search';
+const MAX_KEYWORD_LENGTH = 200;
+
+const md5 = (text) => crypto.createHash('md5').update(text).digest('hex');
+const messageOf = (error) => (error instanceof Error ? error.message : String(error));
+const isPageNumber = (value, max) => typeof value === 'number' && Number.isInteger(value) && value >= 1 && value <= max;
+const isKugouHash = (value) => typeof value === 'string' && /^[0-9a-zA-Z]{1,64}$/.test(value);
+
+function cutKeyword(keyword) {
+  if (keyword.length <= MAX_KEYWORD_LENGTH) return keyword;
+  const last = keyword.charCodeAt(MAX_KEYWORD_LENGTH - 1);
+  const splitsPair = last >= 0xD800 && last <= 0xDBFF;
+  return keyword.slice(0, MAX_KEYWORD_LENGTH - (splitsPair ? 1 : 0));
+}
+
+// KuGou Android signed anonymous search, used when the account-backed search returns nothing
+// or before sign-in. Kept as a plain request (no arbitrary URL proxy in the RPC surface).
+function buildAnonymousSearch(keyword, page, pagesize, now = Date.now()) {
+  const mid = md5(String(now));
+  const params = {
+    sorttype: '0',
+    keyword: cutKeyword(keyword),
+    pagesize,
+    page,
+    userid: '0',
+    appid: '3116',
+    token: '',
+    clienttime: Math.floor(now / 1000),
+    iscorrection: '1',
+    uuid: '-',
+    mid,
+    dfid: '-',
+    clientver: '11070',
+    platform: 'AndroidFilter',
+  };
+  const signatureSource = Object.keys(params)
+    .sort()
+    .map((key) => `${key}=${params[key]}`)
+    .join('');
+  params.signature = md5(`${ANONYMOUS_SEARCH_SALT}${signatureSource}${ANONYMOUS_SEARCH_SALT}`);
+  const url = new URL(ANONYMOUS_SEARCH_URL);
+  for (const [key, value] of Object.entries(params)) url.searchParams.set(key, String(value));
+  return {
+    url: url.toString(),
+    headers: {
+      'User-Agent': 'Android14-1070-11070-201-0-SearchSong-wifi',
+      'KG-Rec': '1',
+      'KG-RC': '1',
+      'KG-CLIENTTIMEMS': String(now),
+      mid,
+      'x-router': 'complexsearch.kugou.com',
+    },
+  };
+}
+
+function buildLegacyPlayInfo(hash) {
+  const url = new URL(LEGACY_PLAY_INFO_URL);
+  url.searchParams.set('cmd', 'playInfo');
+  url.searchParams.set('hash', hash);
+  return {
+    url: url.toString(),
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124.0.0.0 Mobile Safari/537.36',
+    },
+  };
+}
+
+module.exports = function activate(api) {
+  // KuGouMusicApi's request/signature layer reads process.env.platform at request time, while
+  // vendor/kugou-api/loader.js restores the previous value right after loading. Keep it set to
+  // 'lite' so Android-signed requests use the concept-edition appid/clientver/salt instead of
+  // the standard edition's (the standard signature makes KuGou answer 20018 for a lite token).
+  process.env.platform = 'lite';
+
+  // KuGou media CDN needs CORS permission for the renderer's audio and cover elements.
+  api.media.allow({ hosts: ['kugou.com', '*.kugou.com', 'kgimg.com', '*.kgimg.com'] });
+
+  const bridge = createBridge({
+    storage: api.storage,
+    seal: api.seal,
+    warn: (message, extra) => api.log.warn(message, extra),
+    apiLoader: () => require(path.join(__dirname, 'vendor', 'kugou-api', 'loader.js')).load(),
+  });
+
+  // Third-party sources are known to the host as `folium.<mod id>.<source id>`.
+  const [firstSource] = api.manifest?.sources ?? [];
+  if (firstSource?.id) {
+    api.diagnostics.register(`folium.${api.manifest.id}.${firstSource.id}`, {
+      getDiagnostics: () => bridge.getStatus(),
+    });
+  }
+
+  api.rpc.handle('request', async (operation, params) => {
+    try {
+      const data = await bridge.request(String(operation), params && typeof params === 'object' ? params : {});
+      return { ok: true, data };
+    } catch (error) {
+      // The bridge's message contains operation/status/error_code and never credentials.
+      return { ok: false, message: messageOf(error) };
+    }
+  });
+
+  const askPlain = async (request) => {
+    try {
+      const response = await api.net.fetch(request.url, {
+        method: 'GET',
+        headers: request.headers,
+        credentials: 'omit',
+      });
+      return { status: response.status, bodyText: await response.text() };
+    } catch (error) {
+      return { unreachable: true, message: messageOf(error) };
+    }
+  };
+
+  api.rpc.handle('sessionInfo', () => bridge.getSessionInfo());
+
+  api.rpc.handle('anonymousSearch', (keyword, page, pagesize) => {
+    if (typeof keyword !== 'string' || !isPageNumber(page, 10000) || !isPageNumber(pagesize, 100)) {
+      return Promise.reject(new TypeError('anonymousSearch expects a keyword and two page numbers'));
+    }
+    return askPlain(buildAnonymousSearch(keyword, page, pagesize));
+  });
+
+  api.rpc.handle('legacyPlayInfo', (hash) => {
+    if (!isKugouHash(hash)) return Promise.reject(new TypeError('legacyPlayInfo expects a track hash'));
+    return askPlain(buildLegacyPlayInfo(hash));
+  });
+
+  // KuGou's /v1/search lyric endpoint sometimes answers with an empty body; the classic
+  // /search endpoint still supplies the candidate id + accesskey for /download.
+  api.rpc.handle('lyricSearch', (hash) => {
+    if (!isKugouHash(hash)) return Promise.reject(new TypeError('lyricSearch expects a track hash'));
+    const url = new URL(LYRIC_SEARCH_URL);
+    url.searchParams.set('ver', '1');
+    url.searchParams.set('man', 'no');
+    url.searchParams.set('client', 'android');
+    url.searchParams.set('hash', hash);
+    return askPlain({
+      url: url.toString(),
+      headers: { 'User-Agent': 'Android15-1070-11083-46-0-DiscoveryDRADProtocol-wifi' },
+    });
+  });
+};
